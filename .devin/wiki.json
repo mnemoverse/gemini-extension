@@ -1,0 +1,60 @@
+{
+  "repo_notes": [
+    {
+      "content": "Deletion. The MCP tools this extension connects to have no delete tool, so installing the extension or signing in can never wipe memory. That is a property of the MCP tools only, not of the stored data: memories are not permanent. The account holder can delete a single memory or a whole domain through the Mnemoverse REST API, with DELETE /memory/atoms/{atom_id} and DELETE /memory/domain/{domain} (https://mnemoverse.com/docs/api/reference#delete-memory-atoms). Do not describe stored memories as permanent, undeletable, or impossible to remove through the API.\n\nNames. The extension name in gemini-extension.json is mnemoverse-memory, and the MCP server it declares is named mnemoverse.",
+      "author": "Mnemoverse"
+    }
+  ],
+  "pages": [
+    {
+      "title": "Overview",
+      "purpose": "What the extension is, how it connects Gemini CLI to the hosted Mnemoverse MCP server, and a map of the repository files",
+      "parent": null
+    },
+    {
+      "title": "Installation & Getting Started",
+      "purpose": "Install command, first-run OAuth 2.1 sign-in with PKCE, checking the connection with /extensions and /mcp, and recovery steps",
+      "parent": "Overview"
+    },
+    {
+      "title": "Privacy, Data Boundaries & Licensing",
+      "purpose": "What is stored and what is not, what the MCP tools can and cannot do, how memories are deleted through the REST API, vault aliases, and the MIT license",
+      "parent": "Overview"
+    },
+    {
+      "title": "Extension Configuration & MCP Integration",
+      "purpose": "How gemini-extension.json wires Gemini CLI to the remote MCP server",
+      "parent": null
+    },
+    {
+      "title": "gemini-extension.json Manifest Reference",
+      "purpose": "Every field of the manifest: name, version, description, mcpServers, contextFileName",
+      "parent": "Extension Configuration & MCP Integration"
+    },
+    {
+      "title": "Remote MCP Server & Tools",
+      "purpose": "The remote endpoint, the server card, and the tools the server exposes",
+      "parent": "Extension Configuration & MCP Integration"
+    },
+    {
+      "title": "Agent Memory Discipline",
+      "purpose": "The behaviour rules in GEMINI.md for using the memory server",
+      "parent": null
+    },
+    {
+      "title": "Recall Before Acting",
+      "purpose": "When and how the agent recalls memory before a task",
+      "parent": "Agent Memory Discipline"
+    },
+    {
+      "title": "Save After Deciding & Keeping the Past Intact",
+      "purpose": "What the agent saves, and how a changed fact replaces an earlier memory without losing it",
+      "parent": "Agent Memory Discipline"
+    },
+    {
+      "title": "Glossary",
+      "purpose": "Terms used across the extension and its documentation",
+      "parent": null
+    }
+  ]
+}
