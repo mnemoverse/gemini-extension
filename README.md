@@ -1,6 +1,6 @@
 # Mnemoverse Memory for Gemini CLI
 
-Persistent memory for AI agents, shared across tools. One account gives Gemini CLI the same long-term memory it has in Claude Code, Cursor, VS Code, and any other MCP client: write a memory in one tool, recall it in another.
+Long-term memory for Gemini CLI that ChatGPT, Claude and Cursor can use too. Sign in to one Mnemoverse account in each app, and what you save in one can be found from the others.
 
 ## Install
 
